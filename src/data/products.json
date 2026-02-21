@@ -1,0 +1,73 @@
+[
+  { "id": "cottage5_tnuva_250", "name": "קוטג' 5% תנובה 250ג", "category": "מוצרי חלב", "price": 7.2, "tags": ["כשר"], "sub_group": "cottage_5", "brand": "תנובה", "size": "250ג", "in_stock": true },
+  { "id": "cottage5_tara_250", "name": "קוטג' 5% טרה 250ג", "category": "מוצרי חלב", "price": 6.9, "tags": ["כשר"], "sub_group": "cottage_5", "brand": "טרה", "size": "250ג", "in_stock": true },
+
+  { "id": "cottage3_tnuva_250", "name": "קוטג' 3% תנובה 250ג", "category": "מוצרי חלב", "price": 7.2, "tags": ["כשר"], "sub_group": "cottage_3", "brand": "תנובה", "size": "250ג", "in_stock": true },
+  { "id": "cottage3_tara_250", "name": "קוטג' 3% טרה 250ג", "category": "מוצרי חלב", "price": 6.9, "tags": ["כשר"], "sub_group": "cottage_3", "brand": "טרה", "size": "250ג", "in_stock": true },
+
+  { "id": "milk3_tnuva_1l", "name": "חלב 3% תנובה 1 ליטר", "category": "מוצרי חלב", "price": 6.9, "tags": ["כשר"], "sub_group": "milk_3_1l", "brand": "תנובה", "size": "1L", "in_stock": true },
+  { "id": "milk3_tara_1l", "name": "חלב 3% טרה 1 ליטר", "category": "מוצרי חלב", "price": 6.6, "tags": ["כשר"], "sub_group": "milk_3_1l", "brand": "טרה", "size": "1L", "in_stock": true },
+
+  { "id": "milk1_tnuva_1l", "name": "חלב 1% תנובה 1 ליטר", "category": "מוצרי חלב", "price": 6.9, "tags": ["כשר"], "sub_group": "milk_1_1l", "brand": "תנובה", "size": "1L", "in_stock": true },
+  { "id": "milk1_tara_1l", "name": "חלב 1% טרה 1 ליטר", "category": "מוצרי חלב", "price": 6.6, "tags": ["כשר"], "sub_group": "milk_1_1l", "brand": "טרה", "size": "1L", "in_stock": true },
+
+  { "id": "yogurt150_tnuva", "name": "יוגורט טבעי תנובה 150ג", "category": "מוצרי חלב", "price": 3.8, "tags": ["כשר"], "sub_group": "yogurt_natural_150", "brand": "תנובה", "size": "150ג", "in_stock": true },
+  { "id": "yogurt150_tara", "name": "יוגורט טבעי טרה 150ג", "category": "מוצרי חלב", "price": 3.6, "tags": ["כשר"], "sub_group": "yogurt_natural_150", "brand": "טרה", "size": "150ג", "in_stock": true },
+
+  { "id": "cream_cheese5_tnuva_200", "name": "גבינת שמנת 5% תנובה 200ג", "category": "מוצרי חלב", "price": 8.9, "tags": ["כשר"], "sub_group": "cream_cheese_5_200", "brand": "תנובה", "size": "200ג", "in_stock": true },
+  { "id": "cream_cheese5_tara_200", "name": "גבינת שמנת 5% טרה 200ג", "category": "מוצרי חלב", "price": 8.4, "tags": ["כשר"], "sub_group": "cream_cheese_5_200", "brand": "טרה", "size": "200ג", "in_stock": true },
+
+  { "id": "yellow_cheese28_tnuva_200", "name": "גבינה צהובה 28% תנובה 200ג", "category": "מוצרי חלב", "price": 17.9, "tags": ["כשר"], "sub_group": "yellow_cheese_28_200", "brand": "תנובה", "size": "200ג", "in_stock": true },
+  { "id": "yellow_cheese28_tara_200", "name": "גבינה צהובה 28% טרה 200ג", "category": "מוצרי חלב", "price": 16.9, "tags": ["כשר"], "sub_group": "yellow_cheese_28_200", "brand": "טרה", "size": "200ג", "in_stock": true },
+
+  { "id": "eggs_l_12", "name": "ביצים L (12 יח')", "category": "מקרר", "price": 14.9, "tags": ["כשר"], "sub_group": "eggs_12", "brand": "כללי", "size": "12", "in_stock": true },
+  { "id": "eggs_m_12", "name": "ביצים M (12 יח')", "category": "מקרר", "price": 13.9, "tags": ["כשר"], "sub_group": "eggs_12", "brand": "כללי", "size": "12", "in_stock": true },
+
+  { "id": "chicken_breast_kg", "name": "חזה עוף (ק\"ג)", "category": "בשר/עוף", "price": 39.9, "tags": ["כשר"], "sub_group": "chicken_breast", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+  { "id": "turkey_breast_kg", "name": "חזה הודו (ק\"ג)", "category": "בשר/עוף", "price": 44.9, "tags": ["כשר"], "sub_group": "chicken_breast", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+
+  { "id": "rice_1kg", "name": "אורז 1 ק\"ג", "category": "יבשים", "price": 11.9, "tags": ["כשר"], "sub_group": "rice_1kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+  { "id": "rice_basmati_1kg", "name": "אורז בסמטי 1 ק\"ג", "category": "יבשים", "price": 14.9, "tags": ["כשר"], "sub_group": "rice_1kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+
+  { "id": "pasta_spaghetti_500", "name": "פסטה ספגטי 500ג", "category": "יבשים", "price": 6.9, "tags": ["כשר"], "sub_group": "pasta_spaghetti_500", "brand": "כללי", "size": "500ג", "in_stock": true },
+  { "id": "pasta_spaghetti_whole_500", "name": "פסטה ספגטי מחיטה מלאה 500ג", "category": "יבשים", "price": 7.9, "tags": ["כשר"], "sub_group": "pasta_spaghetti_500", "brand": "כללי", "size": "500ג", "in_stock": true },
+
+  { "id": "tomato_paste_160", "name": "רסק עגבניות 160ג", "category": "שימורים", "price": 3.9, "tags": ["כשר"], "sub_group": "tomato_paste_160", "brand": "כללי", "size": "160ג", "in_stock": true },
+  { "id": "tomato_paste_300", "name": "רסק עגבניות 300ג", "category": "שימורים", "price": 5.9, "tags": ["כשר"], "sub_group": "tomato_paste_160", "brand": "כללי", "size": "300ג", "in_stock": true },
+
+  { "id": "tuna_3pack", "name": "טונה בשמן (3 יח')", "category": "שימורים", "price": 16.9, "tags": ["כשר"], "sub_group": "tuna_3", "brand": "כללי", "size": "3", "in_stock": true },
+  { "id": "tuna_water_3pack", "name": "טונה במים (3 יח')", "category": "שימורים", "price": 16.9, "tags": ["כשר"], "sub_group": "tuna_3", "brand": "כללי", "size": "3", "in_stock": true },
+
+  { "id": "olive_oil_750", "name": "שמן זית 750 מ\"ל", "category": "שמנים", "price": 34.9, "tags": ["כשר"], "sub_group": "olive_oil", "brand": "כללי", "size": "750ml", "in_stock": true },
+  { "id": "olive_oil_1l", "name": "שמן זית 1 ליטר", "category": "שמנים", "price": 44.9, "tags": ["כשר"], "sub_group": "olive_oil", "brand": "כללי", "size": "1L", "in_stock": true },
+
+  { "id": "bread_white", "name": "לחם אחיד לבן", "category": "מאפים", "price": 9.9, "tags": ["כשר"], "sub_group": "bread_basic", "brand": "כללי", "size": "כיכר", "in_stock": true },
+  { "id": "bread_whole", "name": "לחם אחיד מלא", "category": "מאפים", "price": 10.9, "tags": ["כשר"], "sub_group": "bread_basic", "brand": "כללי", "size": "כיכר", "in_stock": true },
+
+  { "id": "pita_10", "name": "פיתות (10 יח')", "category": "מאפים", "price": 9.9, "tags": ["כשר"], "sub_group": "pita_10", "brand": "כללי", "size": "10", "in_stock": true },
+  { "id": "tortilla_6", "name": "טורטיות (6 יח')", "category": "מאפים", "price": 12.9, "tags": ["כשר"], "sub_group": "pita_10", "brand": "כללי", "size": "6", "in_stock": true },
+
+  { "id": "cucumber_kg", "name": "מלפפון 1 ק\"ג", "category": "ירקות", "price": 7.9, "tags": ["כשר"], "sub_group": "cucumber_kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+  { "id": "tomato_kg", "name": "עגבנייה 1 ק\"ג", "category": "ירקות", "price": 9.9, "tags": ["כשר"], "sub_group": "cucumber_kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+
+  { "id": "banana_kg", "name": "בננה 1 ק\"ג", "category": "פירות", "price": 9.9, "tags": ["כשר"], "sub_group": "banana_kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+  { "id": "apple_kg", "name": "תפוח 1 ק\"ג", "category": "פירות", "price": 12.9, "tags": ["כשר"], "sub_group": "banana_kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+
+  { "id": "coffee_black_200", "name": "קפה שחור 200ג", "category": "קפה/תה", "price": 18.9, "tags": ["כשר"], "sub_group": "coffee_black", "brand": "כללי", "size": "200ג", "in_stock": true },
+  { "id": "coffee_instant_200", "name": "קפה נמס 200ג", "category": "קפה/תה", "price": 24.9, "tags": ["כשר"], "sub_group": "coffee_black", "brand": "כללי", "size": "200ג", "in_stock": true },
+
+  { "id": "sugar_1kg", "name": "סוכר 1 ק\"ג", "category": "יבשים", "price": 6.9, "tags": ["כשר"], "sub_group": "sugar_1kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+  { "id": "sweetener_300", "name": "ממתיק 300 טבליות", "category": "יבשים", "price": 24.9, "tags": ["כשר"], "sub_group": "sugar_1kg", "brand": "כללי", "size": "300", "in_stock": true },
+
+  { "id": "salt_1kg", "name": "מלח 1 ק\"ג", "category": "תבלינים", "price": 3.9, "tags": ["כשר"], "sub_group": "salt_1kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+  { "id": "salt_coarse_1kg", "name": "מלח גס 1 ק\"ג", "category": "תבלינים", "price": 4.9, "tags": ["כשר"], "sub_group": "salt_1kg", "brand": "כללי", "size": "1ק\"ג", "in_stock": true },
+
+  { "id": "hummus_500", "name": "חומוס 500ג", "category": "סלטים/ממרחים", "price": 12.9, "tags": ["כשר"], "sub_group": "hummus_500", "brand": "כללי", "size": "500ג", "in_stock": true },
+  { "id": "tahini_salad_500", "name": "טחינה/סלט טחינה 500ג", "category": "סלטים/ממרחים", "price": 12.9, "tags": ["כשר"], "sub_group": "hummus_500", "brand": "כללי", "size": "500ג", "in_stock": true },
+
+  { "id": "cola_1_5", "name": "קולה 1.5 ליטר", "category": "שתייה", "price": 8.9, "tags": ["כשר"], "sub_group": "cola_1_5", "brand": "כללי", "size": "1.5L", "in_stock": true },
+  { "id": "cola_zero_1_5", "name": "קולה זירו 1.5 ליטר", "category": "שתייה", "price": 8.9, "tags": ["כשר"], "sub_group": "cola_1_5", "brand": "כללי", "size": "1.5L", "in_stock": true },
+
+  { "id": "water_6x1_5", "name": "מים מינרלים (6×1.5 ל')", "category": "שתייה", "price": 21.9, "tags": ["כשר"], "sub_group": "water_6x1_5", "brand": "כללי", "size": "6x1.5L", "in_stock": true },
+  { "id": "water_12x0_5", "name": "מים מינרלים (12×0.5 ל')", "category": "שתייה", "price": 21.9, "tags": ["כשר"], "sub_group": "water_6x1_5", "brand": "כללי", "size": "12x0.5L", "in_stock": true }
+]
